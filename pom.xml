@@ -19,7 +19,7 @@
         <!-- Override target java release -->
         <!-- <maven.compiler.release>25</maven.compiler.release> -->
         <flowlogix.depchain.version>135</flowlogix.depchain.version>
-        <flowlogix.version>11.8</flowlogix.version>
+        <flowlogix.version>11.9</flowlogix.version>
         <flowlogix.bom.version>155</flowlogix.bom.version>
         <shiro.version>3.0.2</shiro.version>
         <arquillian.graphene.version>3.0.1.Final</arquillian.graphene.version>
