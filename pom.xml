@@ -18,7 +18,7 @@
     <properties>
         <!-- Override target java release -->
         <!-- <maven.compiler.release>25</maven.compiler.release> -->
-        <flowlogix.depchain.version>136</flowlogix.depchain.version>
+        <flowlogix.depchain.version>137</flowlogix.depchain.version>
         <flowlogix.version>11.9.1</flowlogix.version>
         <flowlogix.bom.version>157</flowlogix.bom.version>
         <shiro.version>3.0.2</shiro.version>
